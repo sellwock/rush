@@ -65,6 +65,12 @@ $csproj = [regex]::Replace($csproj, "<Version>[^<]+</Version>", "<Version>$Versi
 $csproj = [regex]::Replace($csproj, "<FileVersion>[^<]+</FileVersion>", "<FileVersion>$Version.0</FileVersion>")
 [System.IO.File]::WriteAllText($csprojPath, $csproj, (New-Object System.Text.UTF8Encoding($false)))
 
+# 1b) update the app's default manifest URL BEFORE building so it's compiled into the exe
+$svcPath = Join-Path $src "Wpf\Services\UpdateService.cs"
+$svc = [System.IO.File]::ReadAllText($svcPath)
+$svc = [regex]::Replace($svc, 'DefaultManifestUrl\s*=\s*"[^"]*";', "DefaultManifestUrl = `"$SiteUrl/latest.json`";")
+[System.IO.File]::WriteAllText($svcPath, $svc, (New-Object System.Text.UTF8Encoding($false)))
+
 # 2) publish single-file exe
 Set-Location $src
 if (Test-Path $dist) { Remove-Item $dist -Recurse -Force }
@@ -87,12 +93,7 @@ $manifest = [ordered]@{
 $json = $manifest | ConvertTo-Json -Depth 4
 [System.IO.File]::WriteAllText((Join-Path $site "latest.json"), $json, (New-Object System.Text.UTF8Encoding($false)))
 
-# 5) update the app's default manifest URL
-$svcPath = Join-Path $src "Wpf\Services\UpdateService.cs"
-$svc = [System.IO.File]::ReadAllText($svcPath)
-$svc = [regex]::Replace($svc, 'DefaultManifestUrl\s*=\s*"[^"]*";', "DefaultManifestUrl = `"$SiteUrl/latest.json`";")
-[System.IO.File]::WriteAllText($svcPath, $svc, (New-Object System.Text.UTF8Encoding($false)))
-
+# 5) remember the site URL
 [System.IO.File]::WriteAllText((Join-Path $site "SITE_URL.txt"), "$SiteUrl`n")
 
 Write-Host ""
