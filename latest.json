@@ -1,12 +1,16 @@
 {
-    "version":  "1.2.0",
-    "url":  "https://github.com/sellwock/rush/releases/download/v1.2.0/Rush.exe",
+    "version":  "1.3.0",
+    "url":  "https://github.com/sellwock/rush/releases/download/v1.3.0/Rush.exe",
     "notes":  [
-                  "Spotify mini status bar now shows the song, artist, time and album cover art (works with the plain Spotify desktop app via Windows media controls).",
-                  "Spicetify WebNowPlaying extension still works for richer control.",
-                  "Spotify window in the macOS render now has rounder, polished edges.",
-                  "The Spotify web player is scaled to fit the whole page inside the window — no more zoomed-in / cut-off view.",
-                  "Play / pause / next / previous buttons now drive Spotify directly."
+                  "Settings tab overhaul: every toggle and slider now saves instantly and pushes the tuned DS4Windows profile straight to your controller setup.",
+                  "Strength and Rotational catch sliders now regenerate the Rush Normal and Rush Sticky profiles live (no more stale values).",
+                  "New Start with Windows toggle in Settings (adds or removes Rush from Windows startup).",
+                  "Custom profile picks in Profiles now stick: choose Rush Normal, Rush Sticky or any DS4Windows profile and Rush remembers it.",
+                  "Profiles page shows which profile is ACTIVE and lets you apply any profile with one click.",
+                  "Fixed the Rotational catch slider showing the wrong multiplier.",
+                  "Fixed theme switching: text and input boxes stay readable across Default, Black, Light, Transparent and Frutiger, and the selected theme chip highlights correctly.",
+                  "Wallpaper Shuffle now repaints the desktop background instantly.",
+                  "About page and sidebar badge now show the real app version."
               ],
-    "sha256":  "21439d21f5cb4e5685e26f91b09b2cb5a7c88dad4deee366d3f850c13932104a"
+    "sha256":  "dfa4930e0a5b171b96d9c68d11d439c4044d0bd9352aaf86046c8de0d579ba07"
 }
