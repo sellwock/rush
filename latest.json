@@ -1,13 +1,12 @@
 {
-    "version":  "1.1.0",
-    "url":  "https://github.com/sellwock/rush/releases/download/v1.1.0/Rush.exe",
+    "version":  "1.2.0",
+    "url":  "https://github.com/sellwock/rush/releases/download/v1.2.0/Rush.exe",
     "notes":  [
-                  "Spotify now opens inside the macOS desktop window (web player, draggable, with traffic lights).",
-                  "Music status bar shows song, artist and time — compatible with the Spicetify WebNowPlaying extension.",
-                  "Minimized Rush restores when you click its dock tab or taskbar button.",
-                  "Launching the DS4 page hides Rush into the system tray; click the tray icon to bring it back.",
-                  "Pushed updates: patch-notes window + Restart to update.",
-                  "Apple SF Pro fonts and refreshed macOS dock icons."
+                  "Spotify mini status bar now shows the song, artist, time and album cover art (works with the plain Spotify desktop app via Windows media controls).",
+                  "Spicetify WebNowPlaying extension still works for richer control.",
+                  "Spotify window in the macOS render now has rounder, polished edges.",
+                  "The Spotify web player is scaled to fit the whole page inside the window — no more zoomed-in / cut-off view.",
+                  "Play / pause / next / previous buttons now drive Spotify directly."
               ],
-    "sha256":  "e7af5b7649a2108e13abe49973f7d73a4c720006d912a81440e3046b1818d1b4"
+    "sha256":  "21439d21f5cb4e5685e26f91b09b2cb5a7c88dad4deee366d3f850c13932104a"
 }
