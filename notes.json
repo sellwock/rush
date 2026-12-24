@@ -1,11 +1,7 @@
 [
-  "Settings tab overhaul: every toggle and slider now saves instantly and pushes the tuned DS4Windows profile straight to your controller setup.",
-  "Strength and Rotational catch sliders now regenerate the Rush Normal and Rush Sticky profiles live (no more stale values).",
-  "New Start with Windows toggle in Settings (adds or removes Rush from Windows startup).",
-  "Custom profile picks in Profiles now stick: choose Rush Normal, Rush Sticky or any DS4Windows profile and Rush remembers it.",
-  "Profiles page shows which profile is ACTIVE and lets you apply any profile with one click.",
-  "Fixed the Rotational catch slider showing the wrong multiplier.",
-  "Fixed theme switching: text and input boxes stay readable across Default, Black, Light, Transparent and Frutiger, and the selected theme chip highlights correctly.",
-  "Wallpaper Shuffle now repaints the desktop background instantly.",
-  "About page and sidebar badge now show the real app version."
+  "New: Aim assist on right trigger (R2). Turn on \"Hold right trigger (R2)\" in Settings and the tuned Rush profile only activates while you hold R2 - release and your own profile is back instantly.",
+  "Works with your own custom DS4Windows profiles: the R2 hold action is attached to every profile automatically.",
+  "The held profile picks up your Strength / Rotational catch sliders and Sticky mode tuning live.",
+  "Home screen now shows HOLD R2 MODE when trigger mode is on.",
+  "Fixed the internal R2 assist profile cluttering the Profiles list."
 ]
