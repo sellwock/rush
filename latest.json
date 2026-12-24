@@ -1,0 +1,13 @@
+{
+    "version":  "1.1.0",
+    "url":  "https://github.com/YOUR-USER/rush/releases/download/v1.1.0/Rush.exe",
+    "notes":  [
+                  "Spotify now opens inside the macOS desktop window (web player, draggable, with traffic lights).",
+                  "Music status bar shows song, artist and time — compatible with the Spicetify WebNowPlaying extension.",
+                  "Minimized Rush restores when you click its dock tab or taskbar button.",
+                  "Launching the DS4 page hides Rush into the system tray; click the tray icon to bring it back.",
+                  "Pushed updates: patch-notes window + Restart to update.",
+                  "Apple SF Pro fonts and refreshed macOS dock icons."
+              ],
+    "sha256":  "17ad30074996a3a7388441aa270f0123f45cc46b6c969b8f6f07af5f544079a0"
+}
