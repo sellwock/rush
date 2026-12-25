@@ -1,12 +1,15 @@
 {
-    "version":  "1.4.0",
-    "url":  "https://github.com/sellwock/rush/releases/download/v1.4.0/Rush.exe",
+    "version":  "1.5.0",
+    "url":  "https://github.com/sellwock/rush/releases/download/v1.5.0/Rush.exe",
     "notes":  [
-                  "New: Aim assist on right trigger (R2). Turn on \"Hold right trigger (R2)\" in Settings and the tuned Rush profile only activates while you hold R2 - release and your own profile is back instantly.",
-                  "Works with your own custom DS4Windows profiles: the R2 hold action is attached to every profile automatically.",
-                  "The held profile picks up your Strength / Rotational catch sliders and Sticky mode tuning live.",
-                  "Home screen now shows HOLD R2 MODE when trigger mode is on.",
-                  "Fixed the internal R2 assist profile cluttering the Profiles list."
+                  "Big aim assist rework. New Response curve in Settings shapes the right stick output - slide toward Precision for finer micro-aim or Snappy for faster turns. It is applied to the tuned profile used on ANY profile (universal), and decks a live curve graph with a stick preview.",
+                  "Per-axis control: new Vertical scale (50-150%) and Stick rotation (-45 to +45 degrees) sliders, written to DS4Windows RSVerticalScale / RSRotation.",
+                  "New Gyro assist: tilt the controller to fine-aim the right stick while R2 is held. Adjustable gyro strength; only active while R2 is down.",
+                  "Hold vs Toggle: you can now choose \u0027Toggle on press\u0027 so one R2 press switches aim assist on and the next switches it off.",
+                  "R2 assist profiles: keep it Universal (every profile, default) or pick which DS4Windows profiles get the R2 aim assist.",
+                  "New Per-game Auto Profiles: add a game .exe and DS4Windows switches to the chosen (or automatic Rush) profile whenever that game is in the foreground.",
+                  "In-app live stick preview on the curve graph shows your stick input vs the shaped output in real time.",
+                  "All previous settings, profiles and R2 hold setup keep working - nothing to reconfigure."
               ],
-    "sha256":  "48e771ab971f2ee8435788cf51e101092b46729e966a4831442e99121fb823b4"
+    "sha256":  "ce865aa6e6d636770081f126ec37c08bdefd87331f6de5161f16e114760f0dbe"
 }
